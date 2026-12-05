@@ -1,6 +1,6 @@
 # Usman Ahmed Fathy
 
-Backend engineer with 3+ years building production PHP / Laravel systems: SaaS platforms, ERP, e-commerce and multi-tenant APIs. I also work with Redis queues, MySQL optimization and Docker. Currently learning Java and Spring Boot.
+Backend engineer with 3+ years building production PHP / Laravel systems: SaaS platforms, ERP, e-commerce and multi-tenant APIs. I also work with Redis queues, MySQL optimization and Docker. Junior Java / Spring Boot, building my own backend projects in it.
 
 ## Open-source packages and projects
 
@@ -12,7 +12,7 @@ Backend engineer with 3+ years building production PHP / Laravel systems: SaaS p
 
 ## Stack
 
-PHP, Laravel, MySQL, Redis, Docker. Learning: Java, Spring Boot.
+PHP, Laravel, MySQL, Redis, Docker. Junior Java / Spring Boot.
 
 Most of my production work (ERP and SaaS backends) is in private company repositories.
 
