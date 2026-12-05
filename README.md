@@ -2,7 +2,7 @@
 
 Backend engineer with 3+ years building production PHP / Laravel systems: SaaS platforms, ERP, e-commerce and multi-tenant APIs. I also work with Redis queues, MySQL optimization and Docker. Junior Java / Spring Boot, building my own backend projects in it.
 
-## Open-source packages and projects
+## Packages and projects
 
 - [CRUD Engine](https://github.com/USmanFathy/CRUD---Engine): generic CRUD services, file lifecycle, nested relation sync and statistics for Laravel 10-12, with tests.
 - [Laravel Import Export](https://github.com/USmanFathy/Laravel-Import-Export): metadata-driven imports, exports and templates for Laravel 12, with queue, tenant and authorization tests.
